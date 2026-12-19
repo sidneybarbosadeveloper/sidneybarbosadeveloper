@@ -1,12 +1,4 @@
-<div align="center">
-
-# 𝐒 𝐈 𝐃 𝐍 𝐄 𝐘 &nbsp; 𝐁 𝐀 𝐑 𝐁 𝐎 𝐒 𝐀
-
-### `Software Developer` • `Python` • `Web` • `Automação`
-
-<sub>Análise e Desenvolvimento de Sistemas &nbsp;|&nbsp; APIs &nbsp;•&nbsp; Dados &nbsp;•&nbsp; Logística &nbsp;•&nbsp; Firebase</sub>
-
-</div>
+![Sidney Barbosa](./banner.svg)
 
 <br/>
 
@@ -44,11 +36,23 @@ Desenvolvedor focado em criar **aplicações web, automações em Python e siste
 
 ---
 
-### 📊 Estatísticas do GitHub
+### 📊 Estatísticas & Atividade
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=sidneybarbosadeveloper&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=e50914&icon_color=e50914" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sidneybarbosadeveloper&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=e50914" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=sidneybarbosadeveloper&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=e50914&icon_color=ff4d55&text_color=c9d1d9&border_color=30363d&border_radius=12&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sidneybarbosadeveloper&layout=donut&langs_count=6&bg_color=0d1117&title_color=e50914&text_color=c9d1d9&border_color=30363d&border_radius=12&locale=pt-br" alt="Linguagens mais usadas" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=sidneybarbosadeveloper&background=0d1117&border=30363d&stroke=30363d&ring=e50914&fire=ff4d55&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff4d55&sideLabels=c9d1d9&dates=8b949e&border_radius=12&locale=pt_BR" alt="Sequência de Commits" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sidneybarbosadeveloper&bg_color=0d1117&color=c9d1d9&line=e50914&point=ffffff&area=true&area_color=e50914&border_color=30363d&radius=12&custom_title=Atividade%20Recente" alt="Gráfico de Atividade" />
 </div>
 
 ---
