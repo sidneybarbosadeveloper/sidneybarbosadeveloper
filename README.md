@@ -63,7 +63,3 @@ Desenvolvedor focado em criar **aplicações web, automações em Python e siste
   <a href="https://www.linkedin.com/in/sidney-barbosa32/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="sidneybarbosa32@yahoo.com">
-    <img src="https://img.shields.io/badge/Email-E50914?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</div>
